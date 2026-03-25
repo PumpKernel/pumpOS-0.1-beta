@@ -54,9 +54,7 @@ First public drop. Runs on any VM software — download, mount, boot.
 
 ## PumpAgent (planned)
 
-PumpAgent is a local AI agent daemon designed to run 24/7 on PumpOS. It connects to your Solana wallet and trades through the [PumpPortal API](https://pumpportal.fun/) — a third-party API for pump.fun that provides both trading and real-time data endpoints. PumpAgent can be controlled remotely through messaging platforms.
-
-> **Note:** PumpAgent is a custom component built for PumpOS. It is not affiliated with Anthropic's [Cowork](https://claude.com/product/cowork) product, though both share the philosophy of AI agents that execute real tasks autonomously.
+PumpAgent is a local AI agent daemon designed to run 24/7 on PumpOS, built on [OpenClaw](https://openclaw.ai/) — the open-source personal AI agent framework. It connects to your Solana wallet and trades through the [PumpPortal API](https://pumpportal.fun/), and can be controlled remotely through messaging platforms like WhatsApp, Telegram, and Discord, using OpenClaw's gateway as the interface layer.
 
 **How it works under the hood:**
 
